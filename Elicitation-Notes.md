@@ -24,5 +24,4 @@ Sources from which requirements can be elicited include:
 - Prototypes: Creating a prototype or mock-up of the software can help elicit requirements by allowing stakeholders to interact with a working model of the software.
 
 - Observation: Observing and analyzing users as they perform their tasks can help elicit their requirements.
-
 https://github.com/jason060601/CEN-3073/wiki/User-Characteristics
