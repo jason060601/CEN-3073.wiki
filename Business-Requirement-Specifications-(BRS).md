@@ -121,3 +121,23 @@ Co-wash - Conditioner Wash
 LOC - Liquid Oil Cream
 LCO - Liquid Cream Oil
 # Wireframe
+Figure 1.1 Main Page
+
+
+![Main Page](https://user-images.githubusercontent.com/73601034/229760439-6bc3bf3b-6eb9-40c9-ae8b-721e13459f1c.PNG)
+
+Figure 1.2 Appointment Page
+![Appointment Page](https://user-images.githubusercontent.com/73601034/229761022-d06bf736-d0ff-4ad9-a7cf-ca31bceedee6.PNG)
+
+Figure 1.3 Hair Page
+![Hair Page](https://user-images.githubusercontent.com/73601034/229761439-b0fa06d1-8e86-4609-9279-51e63d03d50e.PNG)
+
+Figure 1.4 Nail Page
+![Nail Page](https://user-images.githubusercontent.com/73601034/229761905-1edaa411-0ecf-4aae-8f7b-cd501ec91e82.PNG)
+
+# Sample Business Analysis Questions
+What are the functional requirements of the system?
+
+What are the business goals and objectives of the organization?
+
+
